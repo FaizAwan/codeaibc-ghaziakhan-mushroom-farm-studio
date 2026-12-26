@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-mushroom-farm-studio
-mushroom-farm-studio by Ghazia Khan
+# mushroom-farm-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/mushroom-farm-studio/
